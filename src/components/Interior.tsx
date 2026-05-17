@@ -21,7 +21,7 @@ export function Interior() {
         style={{ scale: imgScale }}
       >
         <img
-          src="/images/ferrari-interior.jpg"
+          src="/assets/ferrari-interior.jpg"
           alt="Ferrari Interior"
           className="w-full h-full object-cover"
         />

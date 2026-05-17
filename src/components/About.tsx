@@ -75,7 +75,7 @@ export function About() {
 
               <div className="relative overflow-hidden rounded-xl">
                 <motion.img
-                  src="/images/ferrari-side.jpg"
+                  src="/assets/ferrari-side.jpg"
                   alt="Ferrari Side Profile"
                   className="w-full h-[500px] object-cover"
                   whileHover={{ scale: 1.05, rotate: 0.5 }}
